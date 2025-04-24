@@ -1,9 +1,12 @@
 # Welcome to the Tech-team-4 wiki
 
 
+
+***
 ### Afpsraken git
 
 
+***
 ## Donderdag 24 april
 
 - Doelgroep    
