@@ -17,3 +17,7 @@ Studenten 18 t/m 25 jaar oud
 ...
 - Technische eisen   
 ...
+
+
+Concepten:
+- Een app waarbij je gebruikers aan elkaar kan matchen aan de hand van de game genres die zij leuk vinden. 
