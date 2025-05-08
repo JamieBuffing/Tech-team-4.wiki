@@ -16,5 +16,10 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 
 
 ### CSS
-
+- Variabelen in Camelcase neerzetten.      
+= TestVariabelen
+- Zet bij alle CSS waar op de pagina je dit kan vinden.        
+= Boven een stukje CSS aangeven op welke pagina en waar/ wat op de pagina je kijkt/ ziet
 ### JavaScript
+- Variabelen in Camelcase neerzetten.      
+= TestVariabelen
