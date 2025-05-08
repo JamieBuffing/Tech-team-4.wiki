@@ -25,11 +25,4 @@ Jobstories:
 Requirement list:
 
 ***
-## Donderdag 08 mei
-### Benodigde data
-
-- Game titles
-- Game tags  
-- Game genres     
-
 https://www.reddit.com/r/webdev/comments/bx5z6q/api_for_all_steam_games/
