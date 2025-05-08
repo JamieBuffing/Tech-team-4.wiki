@@ -31,5 +31,5 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 = TestVariabelen
 - Alles gegroepeerd in het bestand.       
 = Dus bovenaan alle variabelen, maar ook alle functies bij elkaar en alle EventListner zien
-- Gebruik altijd accolades {}, ook als het maar één regel is.
+- Gebruik altijd accolades {}, ook als het maar één regel is.    
 = `if (<condition>) { … (even just one line)}`
