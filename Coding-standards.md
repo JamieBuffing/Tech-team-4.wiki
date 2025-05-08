@@ -5,5 +5,5 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 - 
 
 
-## De code
+## De code zelf
 - 
