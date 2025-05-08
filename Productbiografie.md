@@ -1,9 +1,35 @@
+# Ontwerpcyclus (fase 1 & 2)
+
+## Oriënteren (fase 1)
+
+Gebruikersbelangen:     
+- De mogelijkheid om met andere of met iets te kunnen matchen op onze app.
+- De mogelijkheid om te kunnen filteren tussen verschillende elementen.
+- ...
+
+Technische eisen:   
+- ...
+
+## Conceptualiseren
+
+Concepten:
+- Een app waarbij gebruikers met elkaar kunnen matchen aan de hand van de games/game genres die zij leuk vinden. Zo kunnen gebruikers nieuwe vrienden maken en nieuwe games ontdekken die zij interessant vinden. Dit wordt gedaan door de gebruikers te laten filteren door genres, games en andere opties om zo te kunnen matchen met andere.   
+
+Doelgroep:     
+- Studenten 18 t/m 25 jaar oud.
+
+Jobstories:
+
+Requirement list:
+
+***
 # Alle coding standards
-Op deze pagina gaan wij alle coding standards vastleggen van github en van de code zelf.
+Hier leggen wij alle coding standards vast van github en de code zelf.
 
 ## Github en Push messages
 
 ### Github
+- ...
 
 ### Push messages
 - Begin met welke pagina er iets is veranderd **spatie / spatie** en zet er dan het veranderede element bij.          
