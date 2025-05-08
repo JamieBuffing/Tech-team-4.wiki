@@ -13,7 +13,8 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 = Als je een stukje code hebt zet hier een comment bij waarin je uitlegt wat dit stukje code doet.
 
 ### HTML
-
+- Alle tags in lowercase
+- Altijd closing tags gebruiken
 
 ### CSS
 - Variabelen in Camelcase neerzetten.      
