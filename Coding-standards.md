@@ -11,7 +11,7 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 
 ## De code zelf
 - Zet bij alle code een comment met uitleg.           
-= Als je een stukje code hebt zet hier een comment bij waarin je uitlegt wat dit stukje code doet.
+= Als je een stukje code hebt zet hier een comment bij waarin je uitlegt wat dit stukje code is/doet.
 
 ### HTML
 - Alle tags in lowercase
