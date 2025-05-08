@@ -18,8 +18,8 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 - Altijd closing tags gebruiken
 
 ### CSS
-- Variabelen in Camelcase neerzetten.      
-= TestVariabelen
+- Variabelen in camelcase neerzetten.      
+= `testVariabelen`
 - Zet bij alle CSS waar op de pagina je dit kan vinden.        
 = Boven een stukje CSS aangeven op welke pagina en waar/ wat op de pagina je kijkt/ ziet
 - Tussen alle CSS stukjes een witregel overlaten.
