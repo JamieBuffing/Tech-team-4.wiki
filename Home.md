@@ -9,10 +9,11 @@
 ***
 ## Oriënteren
 
-- Gebruikersbelangen     
-...
-- Technische eisen   
-...
+Gebruikersbelangen:     
+- ...
+
+Technische eisen:   
+- ...
 
 ## Conceptualiseren
 
