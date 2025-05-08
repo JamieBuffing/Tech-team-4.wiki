@@ -6,7 +6,7 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 ### Github
 
 ### Push messages
-
+- Begin met welke pagina er iets is veranderd en zet er dan het veranderede element bij.
 
 ## De code zelf
 - Zet bij alle code een comment met uitleg.           
