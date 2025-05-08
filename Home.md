@@ -24,6 +24,11 @@ Concepten:
 Doelgroep:     
 - Studenten 18 t/m 25 jaar oud
 
+Jobstories:
+
+Requirement list:
+
+
 ## Donderdag 08 mei
 ### Benodigde data
 
