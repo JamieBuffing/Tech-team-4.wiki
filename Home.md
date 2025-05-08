@@ -9,9 +9,6 @@
 ***
 ## Donderdag 24 april
 
-- Doelgroep    
-Studenten 18 t/m 25 jaar oud
-
 - Gebruikersbelangen     
 ...
 - Gebruikersbelangen     
@@ -21,7 +18,10 @@ Studenten 18 t/m 25 jaar oud
 
 
 Concepten:
-- Een app waarbij gebruikers met elkaar kunnen matchen aan de hand van de games/game genres die zij leuk vinden. Zo kunnen gebruikers nieuwe vrienden maken en nieuwe games ontdekken die zij interessant vinden. Dit wordt gedaan door de gebruikers te laten filteren door genres, games en andere opties om zo te kunnen matchen met andere. 
+- Een app waarbij gebruikers met elkaar kunnen matchen aan de hand van de games/game genres die zij leuk vinden. Zo kunnen gebruikers nieuwe vrienden maken en nieuwe games ontdekken die zij interessant vinden. Dit wordt gedaan door de gebruikers te laten filteren door genres, games en andere opties om zo te kunnen matchen met andere.   
+
+Doelgroep:     
+- Studenten 18 t/m 25 jaar oud
 
 ## Donderdag 08 mei
 ### Benodigde data
