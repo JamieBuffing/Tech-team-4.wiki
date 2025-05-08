@@ -21,7 +21,7 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 - Zet bij alle CSS waar op de pagina je dit kan vinden.        
 = Boven een stukje CSS aangeven op welke pagina en waar/ wat op de pagina je kijkt/ ziet
 - Tussen alle CSS stukjes een witregel overlaten.
-- Gebruik voor de breedte en hoogte van elementen *______*
+- **Gebruik voor de breedte en hoogte van elementen *______***
 
 
 ### JavaScript
