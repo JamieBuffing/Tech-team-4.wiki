@@ -33,4 +33,4 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 = Dus bovenaan alle variabelen, maar ook alle functies bij elkaar en alle EventListner zien
 - Gebruik altijd accolades {}, ook als het maar één regel is.    
 = `if (<condition>) { … (even just one line)}`   
-- Variabele in dezelfde taal (NL/ENG), nog bespreken welke!!
+- Variabele in dezelfde taal (ENG)!
