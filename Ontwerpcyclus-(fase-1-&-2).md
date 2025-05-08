@@ -1,8 +1,4 @@
-# Welcome to the Tech-team-4 wiki
-
-
-***
-## Oriënteren
+# Oriënteren
 
 Gebruikersbelangen:     
 - De mogelijkheid om met andere of met iets te kunnen matchen op onze app.
@@ -12,7 +8,7 @@ Gebruikersbelangen:
 Technische eisen:   
 - ...
 
-## Conceptualiseren
+# Conceptualiseren
 
 Concepten:
 - Een app waarbij gebruikers met elkaar kunnen matchen aan de hand van de games/game genres die zij leuk vinden. Zo kunnen gebruikers nieuwe vrienden maken en nieuwe games ontdekken die zij interessant vinden. Dit wordt gedaan door de gebruikers te laten filteren door genres, games en andere opties om zo te kunnen matchen met andere.   
