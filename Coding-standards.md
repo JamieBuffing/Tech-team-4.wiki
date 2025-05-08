@@ -6,5 +6,5 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 
 
 ## De code zelf
-- Variabelen in Camelcase neerzetten.       
+- Variabelen in Camelcase neerzetten.
 = TestVariabelen
