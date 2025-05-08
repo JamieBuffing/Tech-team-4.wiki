@@ -9,10 +9,10 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 
 
 ## De code zelf
-
-### HTML
 - Zet bij alle code een comment met uitleg.           
 = Als je een stukje code hebt zet hier een comment bij waarin je uitlegt wat dit stukje code doet.
+
+### HTML
 
 
 ### CSS
@@ -27,3 +27,5 @@ Op deze pagina gaan wij alle coding standards vastleggen van github en van de co
 ### JavaScript
 - Variabelen in Camelcase neerzetten.      
 = TestVariabelen
+- Alles gegroepeerd in het bestand.       
+= Dus bovenaan alle variabelen, maar ook alle functies bij elkaar en alle EventListner zien
