@@ -1,4 +1,9 @@
 # Welkom bij onze wiki.
 ***
 Wij hebben onze wiki opgedeeld in de volgende hoofdstukken.
-1. test 
+* Onze team wiki
+* Persoonlijke wiki van 
+* Persoonlijke wiki van 
+* Persoonlijke wiki van 
+* Persoonlijke wiki van 
+* Overige info en data
